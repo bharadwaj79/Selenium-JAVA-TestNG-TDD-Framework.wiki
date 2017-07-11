@@ -10,7 +10,7 @@ Also removed all static data in test files and moved to ".properties files" whic
 
 Thank you for visiting this page . Please feel free to leave your comments and recommendations . 
 
-Regards
+Regards,
 Bharadwaj.
 
 
